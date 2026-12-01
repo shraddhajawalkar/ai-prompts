@@ -1,2 +1,23 @@
-# ai-prompts
-A curated collection of reusable AI prompts, system instructions, templates, and workflow guides for coding, writing, research, brainstorming, and productivity. Organized by use case and model with practical examples, tips, and notes to help iterate faster, maintain consistent outputs, and build reliable AI-assisted processes across daily projects.
+AI-Prompt-Library/
+│
+├── README.md
+├── LICENSE
+├── coding/
+│   ├── debugging.md
+│   ├── code-review.md
+│   └── code-generation.md
+├── writing/
+│   ├── blog-writing.md
+│   └── email-writing.md
+├── research/
+│   ├── deep-research.md
+│   └── summarization.md
+├── productivity/
+│   ├── planning.md
+│   └── task-management.md
+├── brainstorming/
+│   └── idea-generation.md
+├── system-prompts/
+│   └── assistant-instructions.md
+└── workflows/
+    └── ai-workflows.md
